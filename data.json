@@ -1,6 +1,6 @@
 {
  "app": "Hsueh Food",
- "updatedAt": "2026-11-30T11:00:31.173Z",
+ "updatedAt": "2026-11-30T11:00:38.134Z",
  "items": [
   {
    "id": "r_jianjiao01",
@@ -421,6 +421,23 @@
    "note": "",
    "photo": "",
    "t": 1796036429803
+  },
+  {
+   "id": "mmx35q03rmtqx",
+   "kind": "m",
+   "items": [
+    {
+     "n": "Subway",
+     "a": "",
+     "rid": "",
+     "ph": ""
+    }
+   ],
+   "date": "2026-11-30",
+   "slot": "l",
+   "note": "",
+   "photo": "",
+   "t": 1796036437000
   }
  ]
 }
